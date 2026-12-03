@@ -1,0 +1,10 @@
+# Logs y temporales
+*.log
+*.tmp
+procesos*.txt
+servicios*.txt
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
